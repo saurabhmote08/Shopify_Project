@@ -1,0 +1,45 @@
+body {
+  transition: 0.3s;
+}
+
+/* DARK MODE FULL WEBSITE */
+.dark-mode {
+  background-color: #121212;
+  color: white;
+}
+
+/* Navbar */
+.dark-mode .navbar {
+  background-color: #1e1e1e !important;
+}
+
+/* Cards */
+.dark-mode .card {
+  background-color: #1e1e1e;
+  color: white;
+  border: none;
+}
+
+/* Buttons */
+.dark-mode .btn {
+  background-color: #333;
+  color: white;
+  border: none;
+}
+
+/* Forms */
+.dark-mode input,
+.dark-mode select,
+.dark-mode textarea {
+  background-color: #1e1e1e;
+  color: white;
+  border: 1px solid #555;
+}
+
+/* Footer */
+.dark-mode footer {
+  background-color: #1e1e1e;
+  color: white;
+}
+
+
